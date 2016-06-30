@@ -5,6 +5,21 @@ A Boite is an object with optional functions, these functions will decide how th
 
 ### output 
 
-What the boite gives away. It is a string of the different names with commas `,` separating the outputs. 
+What the boite gives away. It is a string of the different names with commas (`,`) separating the outputs. 
+All the output data is passed, the names indicate which one can be used. 
+
+### input 
+
+What a boite takes as input. An input box is created for each input, as well as a multi-input box. The 
+multi-input box can be useful to stream data from object to object. 
+
+### apply 
+
+What the box does. You can access directly the input and output fields there. 
+
+### update 
+
+Update the boite itself. This is used to update the graphics, or the behaviour of the boite. 
+
 
  
