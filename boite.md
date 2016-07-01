@@ -21,5 +21,9 @@ What the box does. You can access directly the input and output fields there.
 
 Update the boite itself. This is used to update the graphics, or the behaviour of the boite. 
 
+### create 
+
+Starts the behaviour of the boite. Nothing can happen until it is called ? Or it does with errors ?
+
 
  
