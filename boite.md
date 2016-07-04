@@ -25,5 +25,7 @@ Update the boite itself. This is used to update the graphics, or the behaviour o
 
 Starts the behaviour of the boite. Nothing can happen until it is called ? Or it does with errors ?
 
+### delete
 
+Clean allocated data, disable rendering and so on. 
  
