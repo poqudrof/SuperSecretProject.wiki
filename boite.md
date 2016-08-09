@@ -2,11 +2,9 @@
 
 A Boite is an object with optional functions, these functions will decide how the boite looks and behave. 
 
+### create 
 
-### output 
-
-What the boite gives away. It is a string of the different names with commas (`,`) separating the outputs. 
-All the output data is passed, the names indicate which one can be used. 
+Starts the behaviour of the boite. Nothing can happen until it is called ? Or it does with errors ?
 
 ### input 
 
@@ -17,15 +15,22 @@ multi-input box can be useful to stream data from object to object.
 
 What the box does. You can access directly the input and output fields there. 
 
-### update 
+### output 
 
-Update the boite itself. This is used to update the graphics, or the behaviour of the boite. 
+What the boite gives away. It is a string of the different names with commas (`,`) separating the outputs. 
+All the output data is passed, the names indicate which one can be used. 
 
-### create 
 
-Starts the behaviour of the boite. Nothing can happen until it is called ? Or it does with errors ?
 
 ### delete
 
 Clean allocated data, disable rendering and so on. 
- 
+
+### update 
+
+Update the boite itself. This is used to update the graphics, or the behaviour of the boite.
+
+### draw 
+
+Draw info about what is in the boite, or what it does.  
+
