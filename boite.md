@@ -2,9 +2,15 @@
 
 A Boite is an object with optional functions, these functions will decide how the boite looks and behave. 
 
+## Storage 
+@internal_value is stored on the disk when the boite is saved. It is also filled when loaded and can 
+be used an initialization in the create method. 
+
+## Methods 
+
 ### create 
 
-Starts the behaviour of the boite. Nothing can happen until it is called ? Or it does with errors ?
+Starts the behaviour of the boite. It is call when the boite is created. 
 
 ### input 
 
@@ -21,16 +27,11 @@ What the boite gives away. It is a string of the different names with commas (`,
 All the output data is passed, the names indicate which one can be used. 
 
 
-
 ### delete
 
 Clean allocated data, disable rendering and so on. 
 
-### update 
-
-Update the boite itself. This is used to update the graphics, or the behaviour of the boite.
-
 ### draw 
 
-Draw info about what is in the boite, or what it does.  
-
+Draw info about what is in the boite, or what it does. 
+Warning: it is skipped in headless / shipped mode.  
