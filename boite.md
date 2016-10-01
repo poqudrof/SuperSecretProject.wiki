@@ -3,7 +3,7 @@
 A Boite is an object with optional functions, these functions will decide how the boite looks and behave. 
 
 ## Storage 
-@internal_value is stored on the disk when the boite is saved. It is also filled when loaded and can 
+`@internal_data` is stored on the disk when the boite is saved. It is also filled when loaded and can 
 be used an initialization in the create method. 
 
 ## Methods 
