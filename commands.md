@@ -4,3 +4,4 @@
 
 ### Numbers
 
+Numbers spawn a specific boite, just representing the number. 
